@@ -1,5 +1,7 @@
 <!-- G4MEOVER Heltec V4 Hub -->
 <h1 align="center">G4MEOVER · Heltec V4 Hub</h1>
+
+<p align="center"><em><strong>All Signals Converge Here.</strong></em></p>
 <p align="center"><a href="https://github.com/G4MEOVER18/heltec-v4-hub/actions/workflows/platformio-build.yml"><img src="https://github.com/G4MEOVER18/heltec-v4-hub/actions/workflows/platformio-build.yml/badge.svg" alt="CI"></a></p>
 
 <p align="center"><b>Der Funk-Executor des G4MEOVER-Ökosystems</b><br>
@@ -14,6 +16,8 @@ ESP32-S3 + SX1262 LoRa + OLED + GNSS — vom Flipper Zero gesteuert.</p>
 > Timeouts und ausschließlich auf ausdrücklichen Befehl.
 
 ## Was ist das
+
+> *The Nexus of the Invisible.*
 
 Ein **Flipper-Hub** auf Basis der Heltec WiFi LoRa 32 **V4**. Der Flipper Zero steuert
 das Board über GPIO-UART und löst damit Funk-Aktionen aus, die der Flipper selbst nicht
@@ -95,3 +99,7 @@ Flipper Zero  ──UART/BLE──►  Heltec V4 Hub  ──ESP-NOW──►  Sa
 
 Eigenes Projekt des Betreibers. Nutzung der eingebundenen Bibliotheken (U8g2, TinyGPSPlus,
 RadioLib, NimBLE-Arduino) unter deren jeweiligen Lizenzen.
+
+---
+
+<p align="center"><em>Many Frequencies. One Centre.</em></p>
